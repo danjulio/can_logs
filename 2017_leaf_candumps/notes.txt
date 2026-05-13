@@ -1,0 +1,8 @@
+hvac_on_heaton_heatup_heatoff_off.crtd
+  75->90degrees
+  fan ramped up and then down slightly as heat turned down (ended at about 4 bars)
+  mode: feet
+
+
+hvac_heat90_mode_mode_changes.crtd
+  modes: feet, feet+def, ?, ?, feet
